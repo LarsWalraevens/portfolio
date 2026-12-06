@@ -3,13 +3,14 @@ import HomeAboutSection from '@/components/layouts/sections/home-about';
 import HomeHeroSection from '@/components/layouts/sections/home-hero';
 import HomeProjectsSection from '@/components/layouts/sections/home-projects';
 import Seo, { SITE_NAME, SITE_URL } from '@/components/utils/seo';
+import i18n from '../../i18n.json';
 import useTranslation from 'next-translate/useTranslation';
 import { useEffect } from 'react';
 import { useRouter } from "next/router";
 import { animateScroll } from "react-scroll";
 
 /** Person + WebSite JSON-LD, so search engines can tie "lwrs" to Lars Walraevens and this site. */
-const structuredData = (lang: string, description: string) => ({
+const structuredData = (description: string) => ({
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -31,7 +32,7 @@ const structuredData = (lang: string, description: string) => ({
       name: SITE_NAME,
       alternateName: ["lwrs.be", "Lars Walraevens"],
       url: `${SITE_URL}/`,
-      inLanguage: lang,
+      inLanguage: i18n.locales,
       publisher: { "@id": `${SITE_URL}/#person` },
     },
   ],
@@ -39,7 +40,7 @@ const structuredData = (lang: string, description: string) => ({
 
 export default function Home() {
   // # UTILS
-  const { t, lang } = useTranslation('common');
+  const { t } = useTranslation('common');
   const router = useRouter();
 
   useEffect(() => {
@@ -66,7 +67,7 @@ export default function Home() {
         <script
           key="ld-json"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(lang, t("seo_person_description"))) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(t("seo_person_description"))) }}
         />
       </Seo>
       <div className="h-full">
