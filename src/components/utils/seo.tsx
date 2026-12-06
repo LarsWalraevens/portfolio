@@ -4,7 +4,9 @@ import i18n from "../../../i18n.json";
 
 /** The one canonical host: lwrs.be and larswalraevens.be both redirect here. */
 export const SITE_URL = "https://www.lwrs.be";
-export const SITE_NAME = "Lars Walraevens (lwrs)";
+/** Short brand used as the site name (og:site_name, WebSite JSON-LD); page titles carry the full name. */
+export const SITE_NAME = "lwrs";
+export const BRAND = "Lars Walraevens (lwrs)";
 
 const OG_LOCALES: Record<string, string> = { nl: "nl_BE", en: "en_US" };
 
@@ -20,7 +22,8 @@ export const toMetaDescription = (html: string, max = 155) => {
     const text = html.replace(/<[^>]+>/g, "").replace(/\s+/g, " ").trim();
     if (text.length <= max) { return text; }
     const cut = text.slice(0, max - 1);
-    return `${cut.slice(0, cut.lastIndexOf(" "))}…`;
+    const lastSpace = cut.lastIndexOf(" ");
+    return `${lastSpace > 0 ? cut.slice(0, lastSpace) : cut}…`;
 };
 
 interface SeoProps {

@@ -2,7 +2,7 @@ import ContactSection from '@/components/layouts/sections/contact';
 import HomeAboutSection from '@/components/layouts/sections/home-about';
 import HomeHeroSection from '@/components/layouts/sections/home-hero';
 import HomeProjectsSection from '@/components/layouts/sections/home-projects';
-import Seo, { SITE_URL } from '@/components/utils/seo';
+import Seo, { SITE_NAME, SITE_URL } from '@/components/utils/seo';
 import useTranslation from 'next-translate/useTranslation';
 import { useEffect } from 'react';
 import { useRouter } from "next/router";
@@ -28,7 +28,7 @@ const structuredData = (lang: string, description: string) => ({
     {
       "@type": "WebSite",
       "@id": `${SITE_URL}/#website`,
-      name: "lwrs",
+      name: SITE_NAME,
       alternateName: ["lwrs.be", "Lars Walraevens"],
       url: `${SITE_URL}/`,
       inLanguage: lang,
@@ -66,7 +66,7 @@ export default function Home() {
         <script
           key="ld-json"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(lang, t("seo_description"))) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData(lang, t("seo_person_description"))) }}
         />
       </Seo>
       <div className="h-full">

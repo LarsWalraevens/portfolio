@@ -1,4 +1,4 @@
-import Seo, { SITE_NAME, toMetaDescription } from "@/components/utils/seo";
+import Seo, { BRAND, toMetaDescription } from "@/components/utils/seo";
 import { ProjectDataItem } from "@/components/utils/types/types";
 import useTranslation from "next-translate/useTranslation";
 import Link from "next/link";
@@ -15,7 +15,7 @@ export default function ProjectLayout(props: ProjectLayoutProps) {
 
     return <>
         <Seo
-            title={`${props.data.name} | ${SITE_NAME}`}
+            title={`${props.data.name} | ${BRAND}`}
             description={toMetaDescription(t(props.data.description_short))}
             path={`/projects/${props.data.code}`}
         />
