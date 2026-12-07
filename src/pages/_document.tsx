@@ -38,29 +38,22 @@ export default function Document() {
         <link rel="icon" type="image/png" href="/favicon.png" />
         <link rel="shortcut icon" href="/favicon.svg" type="image/x-icon" />
         <meta name="mobile-web-app-capable" content="yes" />
-        <meta name="apple-mobile-web-app-title" content="portfolio" />
+        <meta name="apple-mobile-web-app-title" content="lwrs" />
         <link rel="manifest" href="/manifest.json" />
 
-        <meta name="robots" content="index, follow" />
-        <meta key="googlebot" name="googlebot" content="index,follow" />
-        <meta name="revisit-after" content="7 days" />
         <meta name="author" content="Lars Walraevens" />
-        <meta name="keywords" content="lars walraevens, portfolio lars walraevens, portfolio, lars walraevens portfolio, webdeveloper, software developer, Lars Walraevens" />
+        <meta name="keywords" content="lwrs, lwrs.be, Lars Walraevens, software developer, full-stack developer, agentic coding, Claude Code, Codex, Next.js, .NET, Azure, Mechelen, portfolio" />
 
+        {/* Per-page title, description, canonical, og:url and og:locale come from the Seo component. */}
         <meta property="og:type" content="website" />
-        <meta property="og:locale" content="nl_BE" />
-        <meta property="og:locale:alternate" content="en_US" />
-        <meta property="og:site_name" content="Lars Walraevens - Portfolio" />
-        <meta property="og:url" content="https://larswalraevens.be/" />
         {/* Absolute URL (some scrapers ignore relative ones); bump ?v= when the image changes so caches refresh. */}
-        <meta property="og:image" content="https://larswalraevens.be/og-image.png?v=2" />
+        <meta property="og:image" content="https://www.lwrs.be/og-image.png?v=2" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Lars Walraevens, Software Developer, next to the lw logo on a dark workstation screen" />
 
-        <meta property="twitter:card" content="summary_large_image" />
-        <meta property="twitter:url" content="https://larswalraevens.be/" />
-        <meta property="twitter:image" content="https://larswalraevens.be/og-image.png?v=2" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:image" content="https://www.lwrs.be/og-image.png?v=2" />
 
         {/* THEME STUFF */}
         <meta name="theme-color" content="#0B0B0C" />

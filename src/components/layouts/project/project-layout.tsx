@@ -1,13 +1,11 @@
-import { handleSeoTags } from "@/components/utils/myMethods";
+import Seo, { BRAND, toMetaDescription } from "@/components/utils/seo";
 import { ProjectDataItem } from "@/components/utils/types/types";
 import useTranslation from "next-translate/useTranslation";
-import Head from "next/head";
 import Link from "next/link";
-import NotFound from "../not-found/not-found";
 import ContactSection from "../sections/contact";
 
 interface ProjectLayoutProps {
-    data: ProjectDataItem | false | null;
+    data: ProjectDataItem;
     children: any;
 }
 
@@ -16,29 +14,19 @@ export default function ProjectLayout(props: ProjectLayoutProps) {
     const { t } = useTranslation('common');
 
     return <>
-        <Head>
-            {
-                !props.data ? handleSeoTags("title", t("seo_title")) :
-                    handleSeoTags("title", `Lars Walraevens - ${props.data.name}`)
-            }
-            {
-                handleSeoTags("description", t("seo_description"))
-            }
-        </Head>
+        <Seo
+            title={`${props.data.name} | ${BRAND}`}
+            description={toMetaDescription(t(props.data.description_short))}
+            path={`/projects/${props.data.code}`}
+        />
         <div className="min-h-[50vh]">
             <div className="shell pt-10 max-lg:pt-6">
-                <Link href={props.data ? `/#project-${props.data.code}` : "/#projects"} className="link-arrow label text-muted hover:text-bone">
+                <Link href={`/#project-${props.data.code}`} className="link-arrow label text-muted hover:text-bone">
                     <span className="arrow inline-block rotate-180" aria-hidden="true">&rarr;</span>
                     {t("main_back")}
                 </Link>
             </div>
-            {
-                props.data === null ? <div className="min-h-[60vh]"><NotFound /></div> :
-                    !props.data ? <div className="flex justify-center py-20" role="status" aria-label="Loading">
-                        <span className="diamond animate-spin !w-3 !h-3" aria-hidden="true" />
-                    </div> :
-                        props.children
-            }
+            {props.children}
         </div>
 
         <ContactSection />
