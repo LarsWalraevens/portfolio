@@ -42,7 +42,7 @@ export default function Document() {
         <link rel="manifest" href="/manifest.json" />
 
         <meta name="author" content="Lars Walraevens" />
-        <meta name="keywords" content="lwrs, lwrs.be, Lars Walraevens, full-stack developer, agentic coding, Claude Code, Codex, Next.js, .NET, Azure, Mechelen, portfolio" />
+        <meta name="keywords" content="lwrs, lwrs.be, Lars Walraevens, software developer, full-stack developer, agentic coding, Claude Code, Codex, Next.js, .NET, Azure, Mechelen, portfolio" />
 
         {/* Per-page title, description, canonical, og:url and og:locale come from the Seo component. */}
         <meta property="og:type" content="website" />

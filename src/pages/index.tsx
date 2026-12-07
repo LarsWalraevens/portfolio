@@ -20,7 +20,7 @@ const structuredData = (description: string) => ({
       alternateName: "lwrs",
       url: `${SITE_URL}/`,
       image: `${SITE_URL}/og-image.png`,
-      jobTitle: "Full-stack developer",
+      jobTitle: "Software developer",
       description,
       address: { "@type": "PostalAddress", addressLocality: "Mechelen", addressCountry: "BE" },
       knowsAbout: ["Agentic coding", "Claude Code", "Codex", "React", "Next.js", "TypeScript", ".NET", "Azure"],

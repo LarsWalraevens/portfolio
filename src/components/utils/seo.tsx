@@ -6,7 +6,7 @@ import i18n from "../../../i18n.json";
 export const SITE_URL = "https://www.lwrs.be";
 /** Short brand used as the site name (og:site_name, WebSite JSON-LD); page titles carry the full name. */
 export const SITE_NAME = "lwrs";
-export const BRAND = "Lars Walraevens (lwrs)";
+export const BRAND = "Lars Walraevens";
 
 const OG_LOCALES: Record<string, string> = { nl: "nl_BE", en: "en_US" };
 

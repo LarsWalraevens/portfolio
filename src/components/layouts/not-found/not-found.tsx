@@ -6,7 +6,7 @@ export default function NotFound() {
     const { t } = useTranslation('common');
     return <main className="shell py-24">
         <Head>
-            <title>{`${t("main_404_title")} | Lars Walraevens (lwrs)`}</title>
+            <title>{`${t("main_404_title")} | Lars Walraevens`}</title>
             <meta name="robots" content="noindex" />
         </Head>
         <div className="label text-faint flex items-center gap-3 mb-5">
