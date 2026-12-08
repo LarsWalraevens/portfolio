@@ -70,6 +70,7 @@
     },
     {
         "code": "api-docs",
+        "archived": true,
         "name": "API docs template",
         "sort": 80,
         "isPublic": true,
@@ -90,6 +91,7 @@
     },
     {
         "code": "sonar_events",
+        "archived": true,
         "name": "Sonar Events",
         "isPublic": true,
         "sort": 40,
@@ -110,6 +112,7 @@
     },
     {
         "code": "autinoom",
+        "archived": true,
         "name": "Autinoom",
         "isPublic": true,
         "sort": 61,
@@ -169,6 +172,7 @@
     },
     {
         "code": "waarisdegrens",
+        "archived": true,
         "name": "Waar is de grens",
         "isPublic": true,
         "sort": 50,
