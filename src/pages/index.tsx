@@ -44,9 +44,10 @@ export default function Home() {
   const router = useRouter();
 
   useEffect(() => {
-    if (router.asPath !== router.route) {
+    const hash = router.asPath.split("#")[1];
+    if (hash) {
       setTimeout(() => {
-        const element = document.getElementById(router.asPath.replace("/#", ""));
+        const element = document.getElementById(hash);
 
         if (!element) { return }
         const yOffset = -80; // clear the sticky header

@@ -1,6 +1,10 @@
 export interface ProjectDataItem {
     code: string;
     isPublic: boolean;
+    /** Hidden from the site entirely. */
+    disabled?: boolean;
+    /** Older work: listed behind the "older projects" toggle instead of showcased. */
+    archived?: boolean;
     name: string;
     sort: number;
     tags: Array<string>;

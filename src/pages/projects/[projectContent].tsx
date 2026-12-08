@@ -6,7 +6,7 @@ import useTranslation from "next-translate/useTranslation";
 import Image from "next/image";
 import ImageGallery, { ReactImageGalleryItem } from 'react-image-gallery';
 
-const publicProjects = (projects as unknown as Array<ProjectDataItem & { disabled?: boolean }>)
+const publicProjects = (projects as unknown as Array<ProjectDataItem>)
     .filter((item) => !item.disabled && item.isPublic);
 
 interface ProjectPageProps {
