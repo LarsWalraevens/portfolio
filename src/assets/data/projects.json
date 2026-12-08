@@ -215,6 +215,29 @@
         }
     },
     {
+        "code": "personal-dashboard",
+        "name": "Personal dashboard",
+        "isPublic": true,
+        "sort": 22,
+        "tags": [
+            "NextJS",
+            "TypeScript",
+            "PostgreSQL",
+            "TailwindCSS",
+            "React Query",
+            "WebAuthn"
+        ],
+        "description_short": "project_personal_dashboard_description",
+        "status": {
+            "isLive": false,
+            "src": ""
+        },
+        "showcase": {
+            "format": "images",
+            "amount": 11
+        }
+    },
+    {
         "code": "talentguide",
         "name": "Talentguide",
         "isPublic": true,
