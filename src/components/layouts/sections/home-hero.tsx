@@ -182,7 +182,7 @@ const PLATE_EDIT_EVENT = "plate:edit";
 const PULL_FREE = 260;        // SVG units the points follow the mouse 1:1 (about a quarter of the mark's height)
 const PULL_RESISTANCE = 320;  // past that, a soft rubber band: at most this much further, however far you pull
 const SPRING_K = 380, SPRING_C = 22;
-const usePlateLens = (ref: React.RefObject<HTMLElement>, readoutRef: React.RefObject<HTMLElement>) => {
+const usePlateLens = (ref: React.RefObject<HTMLElement | null>, readoutRef: React.RefObject<HTMLElement | null>) => {
     useEffect(() => {
         const el = ref.current;
         // if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
