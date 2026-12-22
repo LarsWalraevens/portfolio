@@ -297,7 +297,7 @@ b {
     height: 100vh;
 }
 
-.image-gallery-content .image-gallery-slide.center {
+.image-gallery-content .image-gallery-slide.image-gallery-center {
     z-index: 1;
 }
 

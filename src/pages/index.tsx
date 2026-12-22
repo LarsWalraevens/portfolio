@@ -7,7 +7,6 @@ import i18n from '../../i18n.json';
 import useTranslation from 'next-translate/useTranslation';
 import { useEffect } from 'react';
 import { useRouter } from "next/router";
-import { animateScroll } from "react-scroll";
 
 /** Person + WebSite JSON-LD, so search engines can tie "lwrs" to Lars Walraevens and this site. */
 const structuredData = (description: string) => ({
@@ -53,9 +52,7 @@ export default function Home() {
         const yOffset = -80; // clear the sticky header
         const y = element.getBoundingClientRect().top + window.pageYOffset + yOffset;
 
-        animateScroll.scrollTo(y, {
-          duration: 0
-        });
+        window.scrollTo(0, y);
 
       }, 70);
     }
