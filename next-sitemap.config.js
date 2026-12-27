@@ -5,5 +5,5 @@ module.exports = {
   generateRobotsTxt: true,
   // No build-time lastmod: it would change on every deploy whether the content did or not.
   autoLastmod: false,
-  exclude: ['/404', '/*/404'],
+  exclude: ['/404', '/*/404', '/cv', '/*/cv'],
 }

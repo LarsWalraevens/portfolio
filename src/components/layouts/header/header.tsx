@@ -16,8 +16,6 @@ export default function Header() {
     // # UTILS
     const { t, lang } = useTranslation('common');
     const router = useRouter();
-    const { locale } = router;
-    const resumeHref = locale === "nl" ? process.env.NEXT_PUBLIC_RESUME_NL : process.env.NEXT_PUBLIC_RESUME_EN;
 
     // Switching language keeps the visitor where they are instead of jumping to the top. The texts differ
     // in length, so rather than the raw scroll offset we pin the section being read: note where it sits on
@@ -212,7 +210,7 @@ export default function Header() {
 
                 <div className="max-lg:hidden flex items-center justify-self-end gap-10">
                     <LangSwitch />
-                    <a href={resumeHref} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm">{t("nav_resume")} <span aria-hidden="true">↗</span></a>
+                    <Link href="/cv" target="_blank" rel="nofollow noopener" className="btn btn-primary btn-sm">{t("nav_resume")} <span aria-hidden="true">↗</span></Link>
                 </div>
 
                 <button
@@ -286,7 +284,7 @@ export default function Header() {
                             </li>;
                         })}
                     </ul>
-                    <a href={resumeHref} target="_blank" rel="noopener noreferrer" className="menu-item btn btn-primary mt-8 w-full" style={{ "--i": 3 } as CSSProperties}>{t("nav_resume")} <span aria-hidden="true">↗</span></a>
+                    <Link href="/cv" target="_blank" rel="nofollow noopener" className="menu-item btn btn-primary mt-8 w-full" style={{ "--i": 3 } as CSSProperties}>{t("nav_resume")} <span aria-hidden="true">↗</span></Link>
                     <div className="menu-item mt-auto pt-10 pb-[max(2rem,env(safe-area-inset-bottom))]" style={{ "--i": 4 } as CSSProperties}>
                         <div className="flex items-center justify-between gap-4 border-t border-line pt-6">
                             <div className="flex flex-col gap-1">

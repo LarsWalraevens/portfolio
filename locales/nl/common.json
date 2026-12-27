@@ -34,6 +34,8 @@
     "section_about_resume_description": "Benieuwd naar mijn cv?",
     "section_tools_title": "Wat ik graag gebruik",
     "main_my_resume": "Mijn cv",
+    "cv_description": "Even checken of je geen bot bent, daarna opent mijn cv hier vanzelf.",
+    "cv_error": "De controle is niet gelukt of mijn cv kan nu niet geopend worden. Herlaad de pagina om opnieuw te proberen, of stuur me een bericht en ik bezorg het je.",
     "section_projects_title": "Projecten",
     "section_projects_description": "Hieronder staan projecten waar ik met trots aan heb gewerkt en die ik graag met je wil delen.",
     "section_projects_archive_show": "Oudere projecten",

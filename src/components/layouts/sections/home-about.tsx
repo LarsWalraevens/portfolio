@@ -2,6 +2,7 @@ import portrait from "@/assets/img/portrait.jpg";
 import Title from "@/components/layouts/title/title";
 import Image from "next/image";
 import useTranslation from "next-translate/useTranslation";
+import Link from "next/link";
 import { useRouter } from "next/router";
 import { KeyboardEvent, PointerEvent, useEffect, useRef, useState } from "react";
 import MotivationSection from "./about-sections/motivation-section";
@@ -109,8 +110,6 @@ export default function HomeAboutSection(props: HomeSectionProps) {
                 <OtherSection /> :
                 <HobbiesSection />;
 
-    const resumeHref = locale === "nl" ? process.env.NEXT_PUBLIC_RESUME_NL : process.env.NEXT_PUBLIC_RESUME_EN;
-
     return <section id="about" className="bg-surface py-[clamp(72px,10vw,128px)] [--btn-fill:var(--surface)]">
         <div className="shell grid lg:grid-cols-12 gap-x-8 gap-y-10">
             {/* LEFT: title + tab list */}
@@ -192,9 +191,9 @@ export default function HomeAboutSection(props: HomeSectionProps) {
                     </span>
                     <p className="text-bone text-[1.1rem] font-medium leading-snug">{t("section_about_resume_description")}</p>
                 </div>
-                <a href={resumeHref} rel='noopener noreferrer' target="_blank" className="btn btn-primary w-full mt-5">
+                <Link href="/cv" target="_blank" rel="nofollow noopener" className="btn btn-primary w-full mt-5">
                     {t("main_my_resume")} <span aria-hidden="true">↗</span>
-                </a>
+                </Link>
             </div>
             {/* Tools: part of "about", closing the section. */}
             <div className="lg:col-span-12 lg:row-start-3 mt-[clamp(32px,6vw,80px)]">
